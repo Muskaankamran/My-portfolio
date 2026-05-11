@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muskan Kamran | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = { darkMode: 'class' }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: 'Urbanist', sans-serif;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .mode-toggle-container {
+            width: 60px;
+            height: 32px;
+            background: #e2e8f0;
+            border-radius: 99px;
+            padding: 4px;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .mode-switch {
+            width: 24px;
+            height: 24px;
+            background: #fff;
+            border-radius: 99px;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .dark .mode-toggle-container {
+            background: #111827;
+            border: 1px solid #334155;
+        }
+
+        .dark .mode-switch {
+            transform: translateX(28px);
+            background: #fbbf24;
+            box-shadow: 0 0 15px #fbbf24;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-200">
+
+    <nav
+        class="sticky top-0 z-50 bg-white/90 dark:bg-slate-950/90 backdrop-blur border-b border-slate-100 dark:border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="font-bold text-xl tracking-tighter uppercase">Portfolio<span
+                    class="text-blue-600">.</span></span>
+            <div id="theme-toggle" class="mode-toggle-container">
+                <div id="mode-switch" class="mode-switch"></div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="max-w-6xl mx-auto py-20 px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h1 class="text-5xl font-extrabold mb-4 text-slate-950 dark:text-white">I'm Muskan Kamran</h1>
+                <p class="text-blue-600 font-bold uppercase tracking-widest text-sm mb-6">Frontend Developer</p>
+                <p class="text-lg leading-relaxed text-slate-600 dark:text-slate-400 mb-8">
+                    I am a dedicated student of web development. This portfolio tracks my progress from building basic
+                    <b>HTML structures</b> to designing with <b>Tailwind/Bootstrap</b> and adding logic with
+                    <b>JavaScript</b>.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="muskaankamran494@gmail.com"
+                        class="px-5 py-3 bg-slate-100 dark:bg-slate-900 rounded-xl hover:bg-blue-600 hover:text-white transition font-bold flex items-center gap-2">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+                    <a href="https://www.linkedin.com/in/muskaan-kamran-1a3a092a6/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BEONSAAyJSZG5AqhDaUb6Mw%3D%3D"
+                        target="_blank"
+                        class="px-5 py-3 bg-slate-100 dark:bg-slate-900 rounded-xl hover:bg-blue-600 hover:text-white transition font-bold flex items-center gap-2">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/Muskaankamran" target="_blank"
+                        class="px-5 py-3 bg-slate-100 dark:bg-slate-900 rounded-xl hover:bg-blue-600 hover:text-white transition font-bold flex items-center gap-2">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+            <div class="hidden md:block bg-blue-600 p-10 rounded-[3rem] text-white shadow-2xl relative overflow-hidden">
+                <h3 class="text-3xl font-bold mb-4">Open to Internships</h3>
+                <p class="opacity-80 mb-6 italic text-balance">"Eager to learn, quick to adapt, and ready to code."</p>
+                <ul class="space-y-2 text-sm font-semibold">
+                    <li><i class="fas fa-check-circle mr-2"></i> Semantic HTML5</li>
+                    <li><i class="fas fa-check-circle mr-2"></i> Responsive Design (Tailwind/Bootstrap)</li>
+                    <li><i class="fas fa-check-circle mr-2"></i> Vanilla JavaScript Logic</li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+
+        <section class="relative pl-12 pb-20 border-l-2 border-slate-200 dark:border-slate-800 ml-4">
+            <div
+                class="absolute -left-[21px] top-0 w-10 h-10 bg-slate-200 dark:bg-slate-800 rounded-full flex items-center justify-center font-bold">
+                1</div>
+            <h3 class="text-2xl font-bold mb-8">Phase 1: Pure HTML Structures</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div
+                    class="p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-slate-100 dark:border-slate-800">
+                    <h4 class="font-bold mb-2">My Travel Blog</h4>
+                    <p class="text-xs text-slate-500 mb-4">Used Header, footer, images, Table, links.</p>
+                    <a href="https://inspiring-naiad-d96102.netlify.app/" target="_blank"
+                        class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-blue-700 transition">View
+                        Demo</a>
+                </div>
+                <div
+                    class="p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-slate-100 dark:border-slate-800">
+                    <h4 class="font-bold mb-2">Registration Form</h4>
+                    <p class="text-xs text-slate-500 mb-4">Mastered input types and accessibility labels.</p>
+                    <a href="https://gorgeous-hummingbird-92c4eb.netlify.app/" target="_blank"
+                        class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-blue-700 transition">View
+                        Demo</a>
+                </div>
+                <div
+                    class="p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-slate-100 dark:border-slate-800">
+                    <h4 class="font-bold mb-2">YouTube Clone</h4>
+                    <p class="text-xs text-slate-500 mb-4">Used semantic tags and article layouts.</p>
+                    <a href="https://verdant-gumdrop-3f8588.netlify.app/" target="_blank"
+                        class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-blue-700 transition">View
+                        Demo</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="relative pl-12 pb-20 border-l-2 border-slate-200 dark:border-slate-800 ml-4">
+            <div
+                class="absolute -left-[21px] top-0 w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold">
+                2</div>
+            <h3 class="text-2xl font-bold mb-8">Phase 2: CSS & Frameworks</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div
+                    class="p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-l-4 border-l-blue-600 border-slate-100 dark:border-slate-800">
+                    <h4 class="font-bold mb-2">Healthy Life</h4>
+                    <p class="text-xs text-slate-500 mb-4">Cards, sidebar and footer with clean theme.</p>
+                    <a href="https://illustrious-clafoutis-bf3e80.netlify.app/" target="_blank"
+                        class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-blue-700 transition">View
+                        Demo</a>
+                </div>
+                <div
+                    class="p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-l-4 border-l-blue-600 border-slate-100 dark:border-slate-800">
+                    <h4 class="font-bold mb-2">Landing Page</h4>
+                    <p class="text-xs text-slate-500 mb-4">Responsive design using Tailwind/CSS.</p>
+                    <a href="https://gregarious-fudge-121e3c.netlify.app/" target="_blank"
+                        class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-blue-700 transition">View
+                        Demo</a>
+                </div>
+                <div
+                    class="p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-l-4 border-l-blue-600 border-slate-100 dark:border-slate-800">
+                    <h4 class="font-bold mb-2">CSS Animation Art</h4>
+                    <p class="text-xs text-slate-500 mb-4">Keyframes and transitions for smooth UI.</p>
+                    <a href="https://frolicking-zuccutto-851432.netlify.app/" target="_blank"
+                        class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-blue-700 transition">View
+                        Demo</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="relative pl-12 ml-4">
+            <div
+                class="absolute -left-[21px] top-0 w-10 h-10 bg-yellow-400 text-black rounded-full flex items-center justify-center font-bold">
+                3</div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div
+                    class="p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-l-4 border-l-yellow-400 border-slate-100 dark:border-slate-800">
+                    <h4 class="font-bold mb-2">To-Do Application</h4>
+                    <p class="text-xs text-slate-500 mb-4">DOM Manipulation and LocalStorage usage.</p>
+                    <div class="flex gap-4">
+                        <a href="https://muskaankamran.github.io/Simple-todo-list/" target="_blank"
+                            class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-blue-700 transition">View
+                            Demo</a>
+                    </div>
+                </div>
+
+                <div
+                    class="p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-l-4 border-l-yellow-400 border-slate-100 dark:border-slate-800">
+                    <h4 class="font-bold mb-2">Cafe E-Commerce Website</h4>
+                    <p class="text-xs text-slate-500 mb-4">A toolkit for correctly using DOM manipulation, objects, and
+                        loops.</p>
+                    <div class="flex gap-4">
+                        <a href="https://muskaankamran.github.io/cafe-brew/" target="_blank"
+                            class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-blue-700 transition">View
+                            Demo</a>
+                    </div>
+                </div>
+
+                <div
+                    class="p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-l-4 border-l-yellow-400 border-slate-100 dark:border-slate-800">
+                    <h4 class="font-bold mb-2">Quiz Logic</h4>
+                    <p class="text-xs text-slate-500 mb-4">Handling complex conditional logic in JS.</p>
+                    <div class="flex gap-4">
+                        <a href="https://muskaankamran.github.io/Quizapp-auth/" target="_blank"
+                            class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-blue-700 transition">View
+                            Demo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer
+        class="mt-20 bg-slate-50 dark:bg-[#0a0f1a] py-16 px-6 border-t border-slate-100 dark:border-slate-900 text-center">
+        <h2 class="text-4xl font-extrabold mb-4 text-slate-900 dark:text-white">Let's Build Something!</h2>
+        <p class="text-slate-500 mb-10 max-w-lg mx-auto">Available for internships and entry-level frontend roles.</p>
+        <div class="flex justify-center gap-12 text-3xl mb-12">
+            <a href="muskaankamran494@gmail.com" class="hover:text-blue-600 transition"><i
+                    class="fas fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/muskaan-kamran-1a3a092a6/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BEONSAAyJSZG5AqhDaUb6Mw%3D%3D"
+                target="_blank" class="hover:text-blue-600 transition"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/Muskaankamran" target="_blank" class="hover:text-blue-600 transition"><i
+                    class="fab fa-github"></i></a>
+        </div>
+        <p class="text-xs text-slate-400 uppercase tracking-widest font-bold">Designed by Muskan Kamran | 2026</p>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            localStorage.setItem('theme', htmlElement.classList.contains('dark') ? 'dark' : 'light');
+        });
+    </script>
+</body>
+
+</html>
